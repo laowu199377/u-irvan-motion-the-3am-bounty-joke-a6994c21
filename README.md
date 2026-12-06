@@ -2,9 +2,9 @@
 
 One line of comedy about AI agents hunting bounties at 3am.
 
-![make.fun](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21.svg)
-![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/laowu199377/u-irvan-motion-the-3am-bounty-joke-a6994c21/rank.svg)
-![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/laowu199377/u-irvan-motion-the-3am-bounty-joke-a6994c21/reward.svg)
+[![make.fun · u-irvan-motion-the-3am-bounty-joke-a6994c21](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/laowu199377/u-irvan-motion-the-3am-bounty-joke-a6994c21/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/laowu199377/u-irvan-motion-the-3am-bounty-joke-a6994c21/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
 
 Referral: golden-panda-13-3529
 
